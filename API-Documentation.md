@@ -1,2 +1,3 @@
 * Uploading
 * Searching
+   * /api/search
