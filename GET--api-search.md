@@ -90,4 +90,49 @@ http://ourbricks.com/api/search
 | allrightsreserved | All Rights Reserved
 | forsale           | For Sale
 
-## Example Response
+## Example Request/Response
+### Request
+`http://ourbricks.com/api/search?q=truck`
+### Response
+    {
+        "prev_start": null, 
+        "items": [
+            {
+                "price": null, 
+                "thumbnail_link": "http://vu.ourbricks.com/cbe743f813fd8e38a92e8770366495e1/processed/ourbricksThumb.jpg", 
+                "username": "henrik", 
+                "description": "", 
+                "download_link": "http://vu.ourbricks.com/cbe743f813fd8e38a92e8770366495e1/processed/ourbricks.zip", 
+                "title": "Fire Truck", 
+                "viewer_link": "http://ourbricks.com/viewer/cbe743f813fd8e38a92e8770366495e1", 
+                "author": "", 
+                "license_code": "ccbyncsa", 
+                "id": "cbe743f813fd8e38a92e8770366495e1"
+            }, 
+            {
+                "price": null, 
+                "thumbnail_link": "http://vu.ourbricks.com/c699f59c9c61bd9d70ce7b4f7ec50c53/processed/ourbricksThumb.jpg", 
+                "username": "edmundzhu", 
+                "description": "Delta3d Asset", 
+                "download_link": "http://vu.ourbricks.com/c699f59c9c61bd9d70ce7b4f7ec50c53/processed/ourbricks.zip", 
+                "title": "M939 Truck", 
+                "viewer_link": "http://ourbricks.com/viewer/c699f59c9c61bd9d70ce7b4f7ec50c53", 
+                "author": "", 
+                "license_code": "ccby", 
+                "id": "c699f59c9c61bd9d70ce7b4f7ec50c53"
+            }, 
+            {
+                "price": null, 
+                "thumbnail_link": "http://vu.ourbricks.com/562876f9241f30baf21d77060ba60726/processed/ourbricksThumb.jpg", 
+                "username": "", 
+                "description": "\"Pickup\" was rebuilt by M. S. Dunhour at Delta3d and may be freely used and distributed.   \n", 
+                "download_link": "http://vu.ourbricks.com/562876f9241f30baf21d77060ba60726/processed/ourbricks.zip", 
+                "title": "Pickup Truck", 
+                "viewer_link": "http://ourbricks.com/viewer/562876f9241f30baf21d77060ba60726", 
+                "author": "Delta3d Exporting", 
+                "license_code": "ccby", 
+                "id": "562876f9241f30baf21d77060ba60726"
+            }
+        ], 
+        "next_start": null
+    }
