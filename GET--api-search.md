@@ -90,6 +90,4 @@ http://ourbricks.com/api/search
 | allrightsreserved | All Rights Reserved
 | forsale           | For Sale
 
-## Example Request
-
-## Example Request
+## Example Response
