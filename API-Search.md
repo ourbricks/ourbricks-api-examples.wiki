@@ -52,7 +52,7 @@ http://ourbricks.com/api/search
 </tr>
 <tr>
 <td valign="top"><b>license_code</b></td>
-<td>A code that identifies the license assigned for this model. See the table below for details.</td>
+<td>A code that identifies the license assigned for this model. See [[licenses]] for details.</td>
 </tr>
 <tr>
 <td valign="top"><b>download_link</b></td>
@@ -79,16 +79,6 @@ http://ourbricks.com/api/search
 <td>A URL where the model can be viewed on the OurBricks site.</td>
 </tr>
 </table>
-
-## Licenses
-| **Code**          | **Description**
-|-------------------|----------------
-| ccby              | CC Attribution
-| ccbync            | CC Attribution-NonCommercial
-| ccbyncnd          | CC Attribution-NonCommercial-NoDerivs
-| cc0               | CC0 (Public Domain)
-| allrightsreserved | All Rights Reserved
-| forsale           | For Sale
 
 ## Example Request/Response
 ### Request
