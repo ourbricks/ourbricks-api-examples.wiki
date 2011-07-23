@@ -1,27 +1,5 @@
 ## Description
-description
+This method retrieves an OAuth access token from a request token that has been authorized. See the [[OAuth Spec|http://tools.ietf.org/html/rfc5849]] for details.
 
 ## Resource URL
-http://ourbricks.com/
-
-## Parameters
-<table>
-<tr>
-<td valign="top"><b>param</b><br><i>optional?</i></td>
-<td>param description<br><br><i>Example: example</i></td>
-</tr>
-</table>
-
-## Response Fields
-<table>
-<tr>
-<td valign="top"><b>responsefield</b></td>
-<td>description</td>
-</tr>
-</table>
-
-## Example Request/Response
-### Request
-`http://ourbricks.com/`
-### Response
-response
+http://ourbricks.com/oauth-access-token
