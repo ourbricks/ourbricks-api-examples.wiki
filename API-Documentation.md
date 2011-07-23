@@ -1,9 +1,11 @@
-* Authentication
-   * /oauth-request-token - Retrieve an OAuth request token
-   * /oauth-authorize - Authorize a request token
-   * /oauth-access-token - Turn a request token into an access token
-* Uploading
-   * /api/upload - Upload a model to OurBricks
-   * /api/upload-status - Get the processing status of a model after uploading
-* Searching
-   * [[/api/search|GET-api-search]] - Search OurBricks models or retrieve the latest featured models
+## Authentication
+* /oauth-request-token - Retrieve an OAuth request token
+* /oauth-authorize - Authorize a request token
+* /oauth-access-token - Turn a request token into an access token
+
+## Uploading
+* /api/upload - Upload a model to OurBricks
+* /api/upload-status - Get the processing status of a model after uploading
+
+## Searching
+* [[/api/search|GET-api-search]] - Search OurBricks models or retrieve the latest featured models
