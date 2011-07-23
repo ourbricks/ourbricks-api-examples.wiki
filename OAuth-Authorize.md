@@ -1,27 +1,5 @@
 ## Description
-description
+This method presents a UI to ask the user to authorize an OAuth request token. If a callback is given and it matches the API key's whitelisted domains, the user will be redirected to the callback URL. Otherwise, the user will be given a PIN.
 
 ## Resource URL
-http://ourbricks.com/
-
-## Parameters
-<table>
-<tr>
-<td valign="top"><b>param</b><br><i>optional?</i></td>
-<td>param description<br><br><i>Example: example</i></td>
-</tr>
-</table>
-
-## Response Fields
-<table>
-<tr>
-<td valign="top"><b>responsefield</b></td>
-<td>description</td>
-</tr>
-</table>
-
-## Example Request/Response
-### Request
-`http://ourbricks.com/`
-### Response
-response
+http://ourbricks.com/oauth-authorize
