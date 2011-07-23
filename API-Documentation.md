@@ -8,4 +8,4 @@
 * [[/api/upload-status|api-upload-status]] - Get the processing status of a model after uploading
 
 ## Searching
-* [[/api/search|GET-api-search]] - Search OurBricks models or retrieve the latest featured models
+* [[/api/search|API-search]] - Search OurBricks models or retrieve the latest featured models
