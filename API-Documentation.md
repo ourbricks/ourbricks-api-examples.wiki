@@ -1,4 +1,4 @@
-Questions? Use our open [mailing list](https://groups.google.com/forum/#!forum/twitter-development-talk).
+Questions? Use our open [mailing list](https://groups.google.com/group/ourbricks-development-talk/).
 
 ## Authentication
 * [[/oauth-request-token|oauth-request-token]] - Retrieve an OAuth request token
