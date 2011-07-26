@@ -7,5 +7,8 @@
 * [[/api/upload|api-upload]] - Upload a model to OurBricks
 * [[/api/upload-status|api-upload-status]] - Get the processing status of a model after uploading
 
+If you are interested in getting an API key, please [contact
+OurBricks support](http://ourbricks.zendesk.com/anonymous_requests/new).
+
 ## Searching
 * [[/api/search|API-search]] - Search OurBricks models or retrieve the latest featured models
