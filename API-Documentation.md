@@ -1,3 +1,5 @@
+Questions? Use our open [mailing list](https://groups.google.com/forum/#!forum/twitter-development-talk).
+
 ## Authentication
 * [[/oauth-request-token|oauth-request-token]] - Retrieve an OAuth request token
 * [[/oauth-authorize|oauth-authorize]] - Authorize a request token
