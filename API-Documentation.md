@@ -10,7 +10,7 @@ Questions? Use our open [mailing list](https://groups.google.com/group/ourbricks
 * [[/api/upload-status|api-upload-status]] - Get the processing status of a model after uploading
 
 If you are interested in getting an API key, please [contact
-OurBricks support](http://ourbricks.zendesk.com/anonymous_requests/new).
+OurBricks support](http://ourbricks.zendesk.com/anonymous_requests/new) or ask on the [mailing list](https://groups.google.com/group/ourbricks-development-talk/).
 
 ## Searching
 * [[/api/search|API-search]] - Search OurBricks models or retrieve the latest featured models
