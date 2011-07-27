@@ -14,3 +14,7 @@ OurBricks support](http://ourbricks.zendesk.com/anonymous_requests/new).
 
 ## Searching
 * [[/api/search|API-search]] - Search OurBricks models or retrieve the latest featured models
+
+## Sample code
+* [OurBricks API Examples](https://github.com/ourbricks/ourbricks-api-examples)
+* [OurBricks-Blender](https://github.com/ourbricks/ourbricks-blender) is an addon for [Blender](http://www.blender.org/) which makes it simple to import from and export to OurBricks
