@@ -18,8 +18,9 @@ OurBricks support](http://ourbricks.zendesk.com/anonymous_requests/new) or ask o
 * [[/api/search|API-search]] - Search OurBricks models or retrieve the latest featured models
 
 ## Sample code
+### Official
 * [OurBricks API Examples](https://github.com/ourbricks/ourbricks-api-examples)
 * [OurBricks-Blender](https://github.com/ourbricks/ourbricks-blender) is an addon for [Blender](http://www.blender.org/) which makes it simple to import from and export to OurBricks
 
-### 3rd Party 
+### Third-Party 
 * [OWL_OurBricks](https://github.com/josmas/OWL_OurBricks) is an [Open Wonderland](http://openwonderland.org/) module to connect to OurBricks and automate the download of 3D models in-world
