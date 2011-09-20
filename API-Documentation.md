@@ -1,5 +1,5 @@
 ## Info
-Questions? Use our open [mailing list](https://groups.google.com/group/ourbricks-development-talk/).
+Questions? Use our open [mailing list](https://groups.google.com/group/ourbricks-development-talk/) or join us on IRC at #ourbricks on irc.freenode.net
 
 ## Methods
 ### Authentication
