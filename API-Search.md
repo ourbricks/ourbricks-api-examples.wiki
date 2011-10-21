@@ -86,9 +86,19 @@ http://ourbricks.com/api/search
 
 ## Example Request/Response
 ### Request
-`GET http://ourbricks.com/api/search?q=hill`
+```
+GET /api/search?q=hill HTTP/1.1
+Host: ourbricks.com
+```
+
 ### Response
 ```
+HTTP/1.1 200 OK
+Date: Fri, 21 Oct 2011 16:36:26 GMT
+Server: Apache/2.2.14 (Ubuntu)
+Content-Length: 2758
+Access-Control-Allow-Origin: http://vu.ourbricks.com
+Content-Type: application/json
 {
     "prev_start": null, 
     "items": [
