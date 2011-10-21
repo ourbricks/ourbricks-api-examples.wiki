@@ -80,7 +80,7 @@ http://ourbricks.com/api/search
 </tr>
 <tr>
 <td valign="top"><b>technical_details</b></td>
-<td>A dictionary of technical details about the model. Technical details are determined asynchronously after a user uploads a model, so shortly after being uploaded, the entries in this dictionary might be null. They could also be null if an error occurred when processing the model.</td>
+<td>A dictionary of technical details about the model. Technical details are determined asynchronously after a user uploads a model, so shortly after being uploaded, the entries in this dictionary might be null. They could also be null if an error occurred when processing the model. See [[Technical Details]] for details.</td>
 </tr>
 </table>
 
