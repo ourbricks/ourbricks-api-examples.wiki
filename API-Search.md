@@ -78,11 +78,15 @@ http://ourbricks.com/api/search
 <td valign="top"><b>viewer_link</b></td>
 <td>A URL where the model can be viewed on the OurBricks site.</td>
 </tr>
+<tr>
+<td valign="top"><b>technical_details</b></td>
+<td>A dictionary of technical details about the model. Technical details are determined asynchronously after a user uploads a model, so shortly after being uploaded, the entries in this dictionary might be null. They could also be null if an error occurred when processing the model.</td>
+</tr>
 </table>
 
 ## Example Request/Response
 ### Request
-`http://ourbricks.com/api/search?q=hill`
+`GET http://ourbricks.com/api/search?q=hill`
 ### Response
 ```
 {
