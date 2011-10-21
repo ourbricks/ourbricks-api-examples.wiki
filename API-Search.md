@@ -82,47 +82,61 @@ http://ourbricks.com/api/search
 
 ## Example Request/Response
 ### Request
-`http://ourbricks.com/api/search?q=truck`
+`http://ourbricks.com/api/search?q=hill`
 ### Response
-    {
-        "prev_start": null, 
-        "items": [
-            {
-                "price": null, 
-                "thumbnail_link": "http://vu.ourbricks.com/cbe743f813fd8e38a92e8770366495e1/processed/ourbricksThumb.jpg", 
-                "username": "henrik", 
-                "description": "", 
-                "download_link": "http://vu.ourbricks.com/cbe743f813fd8e38a92e8770366495e1/processed/ourbricks.zip", 
-                "title": "Fire Truck", 
-                "viewer_link": "http://ourbricks.com/viewer/cbe743f813fd8e38a92e8770366495e1", 
-                "author": "", 
-                "license_code": "ccbyncsa", 
-                "id": "cbe743f813fd8e38a92e8770366495e1"
+```
+{
+    "prev_start": null, 
+    "items": [
+        {
+            "username": "henrik", 
+            "description": "Yellow Crane Tower (Chinese: \u9ec4\u9e64\u697c; pinyin: Hu\u00e1ng H\u00e8 L\u00f3u) is a famous and historic tower, first built in the year 223 AD, the current structure however, was rebuilt in 1981. The tower stands on Sheshan (Snake Hill), at the bank of Yangtze River in the Wuchang District, of the city of Wuhan, in Hubei province of central China.", 
+            "price": null, 
+            "thumbnail_link": "http://vu.ourbricks.com/05e16f4a4f5d9d024c0b2043e7fec72e/processed/ourbricksThumb.jpg?131921388595", 
+            "viewer_link": "http://ourbricks.com/viewer/05e16f4a4f5d9d024c0b2043e7fec72e", 
+            "id": "05e16f4a4f5d9d024c0b2043e7fec72e", 
+            "license_code": "ccby", 
+            "technical_details": {
+                "num_normals": 149562, 
+                "num_triangles": 49862, 
+                "num_effects": 39, 
+                "num_texcoords": 149574, 
+                "texture_ram": 25944064, 
+                "draw_calls_raw": 2193, 
+                "num_textures": 35, 
+                "draw_calls_with_material_batching": 39, 
+                "num_vertices": 150964, 
+                "draw_calls_with_instance_batching": 219
             }, 
-            {
-                "price": null, 
-                "thumbnail_link": "http://vu.ourbricks.com/c699f59c9c61bd9d70ce7b4f7ec50c53/processed/ourbricksThumb.jpg", 
-                "username": "edmundzhu", 
-                "description": "Delta3d Asset", 
-                "download_link": "http://vu.ourbricks.com/c699f59c9c61bd9d70ce7b4f7ec50c53/processed/ourbricks.zip", 
-                "title": "M939 Truck", 
-                "viewer_link": "http://ourbricks.com/viewer/c699f59c9c61bd9d70ce7b4f7ec50c53", 
-                "author": "", 
-                "license_code": "ccby", 
-                "id": "c699f59c9c61bd9d70ce7b4f7ec50c53"
+            "title": " Yellow Crane Tower", 
+            "author": "\u0410\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u0427\u0438\u0433\u0438\u0440\u0438\u043d\u0441\u043a\u0438\u0439", 
+            "download_link": "http://vu.ourbricks.com/05e16f4a4f5d9d024c0b2043e7fec72e/processed/ourbricks.zip"
+        }, 
+        {
+            "username": "trevorfsmith", 
+            "description": "A modern chair", 
+            "price": null, 
+            "thumbnail_link": "http://vu.ourbricks.com/d513033b120386b7c61e01e08be6b308/processed/ourbricksThumb.jpg?131921388595", 
+            "viewer_link": "http://ourbricks.com/viewer/d513033b120386b7c61e01e08be6b308", 
+            "id": "d513033b120386b7c61e01e08be6b308", 
+            "license_code": "ccby", 
+            "technical_details": {
+                "num_normals": 0, 
+                "num_triangles": 1096, 
+                "num_effects": 2, 
+                "num_texcoords": 0, 
+                "texture_ram": 0, 
+                "draw_calls_raw": 1, 
+                "num_textures": 0, 
+                "draw_calls_with_material_batching": 1, 
+                "num_vertices": 3288, 
+                "draw_calls_with_instance_batching": 1
             }, 
-            {
-                "price": null, 
-                "thumbnail_link": "http://vu.ourbricks.com/562876f9241f30baf21d77060ba60726/processed/ourbricksThumb.jpg", 
-                "username": "", 
-                "description": "\"Pickup\" was rebuilt by M. S. Dunhour at Delta3d and may be freely used and distributed.   \n", 
-                "download_link": "http://vu.ourbricks.com/562876f9241f30baf21d77060ba60726/processed/ourbricks.zip", 
-                "title": "Pickup Truck", 
-                "viewer_link": "http://ourbricks.com/viewer/562876f9241f30baf21d77060ba60726", 
-                "author": "Delta3d Exporting", 
-                "license_code": "ccby", 
-                "id": "562876f9241f30baf21d77060ba60726"
-            }
-        ], 
-        "next_start": null
-    }
+            "title": "Hill House Chair", 
+            "author": "Alamgis Nasir", 
+            "download_link": "http://vu.ourbricks.com/d513033b120386b7c61e01e08be6b308/processed/ourbricks.zip"
+        }
+    ], 
+    "next_start": null
+}
+```
