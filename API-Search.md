@@ -124,6 +124,18 @@ http://ourbricks.com/api/search
 </tr>
 </table>
 
+## Example Queries
+* Featured Models  
+http://ourbricks.com/api/search
+* Models with _man_ in them that have less than 1500 triangles  
+http://ourbricks.com/api/search?q=man&num_triangles=*,1500
+* All models with greater than 100 effects  
+http://ourbricks.com/api/search?q=*&num_effects=100,*
+* All models with between 1000 and 2000 triangles  
+http://ourbricks.com/api/search?q=*&num_triangles=1000,2000
+* All models with at least 1 texture and texture ram is less than 1MB:  
+http://ourbricks.com/api/search?q=*&num_textures=1,*&texture_ram=*,1048576
+
 ## Example Request/Response
 ### Request
 ```
