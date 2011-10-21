@@ -18,6 +18,46 @@ http://ourbricks.com/api/search
 <td valign="top"><b>limit</b><br><i>optional</i></td>
 <td>The maximum number of results to return. Defaults to 100.<br><br><i>Example: 200</i></td>
 </tr>
+<tr>
+<td valign="top"><b>draw_calls_raw</b><br><i>optional</i></td>
+<td>See [[Technical Details]] for description.<br><br><i>Example: See [[Range Format]]</i></td>
+</tr>
+<tr>
+<td valign="top"><b>draw_calls_with_instance_batching</b><br><i>optional</i></td>
+<td>See [[Technical Details]] for description.<br><br><i>Example: See [[Range Format]]</i></td>
+</tr>
+<tr>
+<td valign="top"><b>draw_calls_with_material_batching</b><br><i>optional</i></td>
+<td>See [[Technical Details]] for description.<br><br><i>Example: See [[Range Format]]</i></td>
+</tr>
+<tr>
+<td valign="top"><b>num_effects</b><br><i>optional</i></td>
+<td>See [[Technical Details]] for description.<br><br><i>Example: See [[Range Format]]</i></td>
+</tr>
+<tr>
+<td valign="top"><b>num_normals</b><br><i>optional</i></td>
+<td>See [[Technical Details]] for description.<br><br><i>Example: See [[Range Format]]</i></td>
+</tr>
+<tr>
+<td valign="top"><b>num_texcoords</b><br><i>optional</i></td>
+<td>See [[Technical Details]] for description.<br><br><i>Example: See [[Range Format]]</i></td>
+</tr>
+<tr>
+<td valign="top"><b>num_textures</b><br><i>optional</i></td>
+<td>See [[Technical Details]] for description.<br><br><i>Example: See [[Range Format]]</i></td>
+</tr>
+<tr>
+<td valign="top"><b>num_triangles</b><br><i>optional</i></td>
+<td>See [[Technical Details]] for description.<br><br><i>Example: See [[Range Format]]</i></td>
+</tr>
+<tr>
+<td valign="top"><b>num_vertices</b><br><i>optional</i></td>
+<td>See [[Technical Details]] for description.<br><br><i>Example: See [[Range Format]]</i></td>
+</tr>
+<tr>
+<td valign="top"><b>texture_ram</b><br><i>optional</i></td>
+<td>See [[Technical Details]] for description.<br><br><i>Example: See [[Range Format]]</i></td>
+</tr>
 </table>
 
 ## Response Fields
@@ -99,6 +139,7 @@ Server: Apache/2.2.14 (Ubuntu)
 Content-Length: 2758
 Access-Control-Allow-Origin: http://vu.ourbricks.com
 Content-Type: application/json
+
 {
     "prev_start": null, 
     "items": [
