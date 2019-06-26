@@ -58,6 +58,7 @@ http://ourbricks.com/api/search
 <td valign="top"><b>texture_ram</b><br><i>optional</i></td>
 <td>See [[Technical Details]] for description.<br><br><i>Example: See [[Range Format]]</i></td>
 </tr>
+
 </table>
 
 ## Response Fields
