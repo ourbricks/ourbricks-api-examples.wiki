@@ -1,4 +1,4 @@
-## Info
+## InfO
 
 This page is for people developing [OurBricks](http://ourbricks.com/) applications. Questions? Use our open [mailing list](https://groups.google.com/group/ourbricks-development-talk/) or join us on IRC at #ourbricks on irc.freenode.net
 
